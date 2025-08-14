@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(165, 159, 159);
+}
+
+section {
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 0 10px;
+
+}
+#container {
+  max-width: 1280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-height: 90dvh;
+
+  /* max-height: 60dvh; */
+  /* border: 2px solid white;  */
+}
+
+/* Por defecto, los botones están ocultos en desktop */
+.d-pad-container {
+  display: none;
+  padding: 20px;
+}
+
+/* Cuando la pantalla sea de 768px o menos (móviles/tablets)... */
+@media (max-width: 768px) {
+  /* ...hacemos visible el contenedor de botones */
+  .d-pad-container {
+    display: block; /* Hacemos visible el contenedor */
+    text-align: center; /* Centramos los botones */
+  }
+
+  .d-pad-row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .d-pad-button {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    margin: 0 5px;
+    background-color: #444;
+    color: white;
+    border: 2px solid #666;
+    border-radius: 10px;
+    /* Evita que se seleccione el texto del botón al tocarlo */
+    user-select: none;
+  }
+
+  /* Estilo para cuando se presiona un botón */
+  .d-pad-button:active {
+    background-color: #666;
+  }
+}
